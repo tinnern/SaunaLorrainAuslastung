@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-05T08:54:19.646804+01:00",
+  "timestamp": "2026-12-05T17:58:43.387727+01:00",
   "saunas": [
     {
       "name": "Sauna rechts",
-      "current_seats": -1,
+      "current_seats": 50,
       "max_seats": 40,
-      "occupancy_percent": -2.5,
-      "capacity_message": "Mir hei zue. | We are closed."
+      "occupancy_percent": 125.0,
+      "capacity_message": "Im Mom\u00e4nt isch vou. Unger 10 L\u00fct si am warte. | At the moment we are full.  Less then 10 people waiting."
     }
   ],
   "weather": {
-    "temperature": -0.5,
-    "apparent_temperature": -2.9,
-    "humidity": 100,
+    "temperature": 0.7,
+    "apparent_temperature": -1.9,
+    "humidity": 95,
     "precipitation": 0.0,
-    "weather_code": 56,
-    "weather_description": "Unbekannt | Unknown",
+    "weather_code": 45,
+    "weather_description": "Nebel | Fog",
     "cloud_cover": 100,
     "is_rainy": false,
     "is_sunny": false
