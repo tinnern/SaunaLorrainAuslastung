@@ -160675,5 +160675,24 @@
       "is_rainy": false,
       "is_sunny": false
     }
+  },
+  {
+    "timestamp": "2026-12-06T14:16:00.725230+01:00",
+    "name": "Sauna rechts",
+    "current_seats": 47,
+    "max_seats": 40,
+    "occupancy_percent": 117.5,
+    "capacity_message": "Im Mom\u00e4nt isch vou. Es paari si am warte. | At the moment we are full.  A few people waiting.",
+    "weather": {
+      "temperature": -0.4,
+      "apparent_temperature": -3.0,
+      "humidity": 97,
+      "precipitation": 0.0,
+      "weather_code": 45,
+      "weather_description": "Nebel | Fog",
+      "cloud_cover": 100,
+      "is_rainy": false,
+      "is_sunny": false
+    }
   }
 ]
