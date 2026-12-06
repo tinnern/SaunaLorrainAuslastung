@@ -160656,5 +160656,24 @@
       "is_rainy": false,
       "is_sunny": false
     }
+  },
+  {
+    "timestamp": "2026-12-06T04:58:59.890353+01:00",
+    "name": "Sauna rechts",
+    "current_seats": 40,
+    "max_seats": 40,
+    "occupancy_percent": 100.0,
+    "capacity_message": "Im Mom\u00e4nt isch vou. Churzi Wartezyt. | At the moment we are full. Short waiting time.",
+    "weather": {
+      "temperature": -0.8,
+      "apparent_temperature": -3.5,
+      "humidity": 94,
+      "precipitation": 0.0,
+      "weather_code": 77,
+      "weather_description": "Schneek\u00f6rner | Snow grains",
+      "cloud_cover": 100,
+      "is_rainy": false,
+      "is_sunny": false
+    }
   }
 ]
