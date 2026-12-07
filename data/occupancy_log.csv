@@ -8637,3 +8637,4 @@ timestamp,name,current_seats,max_seats,occupancy_percent,capacity_message
 2026-12-06T14:16:00.725230+01:00,Sauna rechts,47,40,117.5,Im Momänt isch vou. Es paari si am warte. | At the moment we are full.  A few people waiting.
 2026-12-06T22:27:05.410320+01:00,Sauna rechts,-1,40,-2.5,Mir hei zue. | We are closed.
 2026-12-07T03:49:51.965039+01:00,Sauna rechts,-1,40,-2.5,Mir hei zue. | We are closed.
+2026-12-07T14:00:10.451597+01:00,Sauna rechts,11,40,27.5,Es het gäbig Platz. | Plenty of space.
