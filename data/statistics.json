@@ -64,10 +64,10 @@
         "count": 62
       },
       "Sauna rechts": {
-        "avg": 11.2,
+        "avg": 11.1,
         "min": -2.5,
         "max": 112.5,
-        "count": 163
+        "count": 164
       }
     },
     "5": {
@@ -1417,10 +1417,10 @@
           "count": 9
         },
         "Sauna rechts": {
-          "avg": 9.1,
+          "avg": 8.7,
           "min": -2.5,
           "max": 70.0,
-          "count": 25
+          "count": 26
         }
       },
       "5": {
