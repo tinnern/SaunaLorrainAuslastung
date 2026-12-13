@@ -160922,5 +160922,24 @@
       "is_rainy": false,
       "is_sunny": true
     }
+  },
+  {
+    "timestamp": "2026-12-13T08:28:04.871556+01:00",
+    "name": "Sauna rechts",
+    "current_seats": -1,
+    "max_seats": 40,
+    "occupancy_percent": -2.5,
+    "capacity_message": "Mir hei zue. | We are closed.",
+    "weather": {
+      "temperature": 0.0,
+      "apparent_temperature": -2.4,
+      "humidity": 92,
+      "precipitation": 0.0,
+      "weather_code": 66,
+      "weather_description": "Leichter Gefrierregen | Light freezing rain",
+      "cloud_cover": 100,
+      "is_rainy": true,
+      "is_sunny": false
+    }
   }
 ]
