@@ -161074,5 +161074,24 @@
       "is_rainy": false,
       "is_sunny": false
     }
+  },
+  {
+    "timestamp": "2026-12-17T10:31:43.156667+01:00",
+    "name": "Sauna rechts",
+    "current_seats": 8,
+    "max_seats": 40,
+    "occupancy_percent": 20.0,
+    "capacity_message": "Es het g\u00e4big Platz. | Plenty of space.",
+    "weather": {
+      "temperature": 3.0,
+      "apparent_temperature": 0.8,
+      "humidity": 95,
+      "precipitation": 0.0,
+      "weather_code": 45,
+      "weather_description": "Nebel | Fog",
+      "cloud_cover": 100,
+      "is_rainy": false,
+      "is_sunny": false
+    }
   }
 ]
