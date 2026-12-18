@@ -8661,3 +8661,4 @@ timestamp,name,current_seats,max_seats,occupancy_percent,capacity_message
 2026-12-18T00:55:35.528834+01:00,Sauna rechts,-1,40,-2.5,Mir hei zue. | We are closed.
 2026-12-18T05:57:41.854423+01:00,Sauna rechts,-1,40,-2.5,Mir hei zue. | We are closed.
 2026-12-18T12:08:18.227006+01:00,Sauna rechts,40,40,100.0,Im Momänt isch vou. Churzi Wartezyt. | At the moment we are full. Short waiting time.
+2026-12-18T17:48:11.025230+01:00,Sauna rechts,51,40,127.5,Im Momänt isch vou. Unger 10 Lüt si am warte. | At the moment we are full.  Less then 10 people waiting.
