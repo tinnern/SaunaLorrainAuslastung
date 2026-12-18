@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T00:55:35.528834+01:00",
+  "timestamp": "2026-12-18T05:57:41.854423+01:00",
   "saunas": [
     {
       "name": "Sauna rechts",
@@ -11,7 +11,7 @@
   ],
   "weather": {
     "temperature": 2.4,
-    "apparent_temperature": 0.6,
+    "apparent_temperature": 0.5,
     "humidity": 99,
     "precipitation": 0.0,
     "weather_code": 45,
