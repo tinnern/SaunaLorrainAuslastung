@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-19T12:47:40.843665+01:00",
+  "timestamp": "2026-12-19T17:52:07.074372+01:00",
   "saunas": [
     {
       "name": "Sauna rechts",
-      "current_seats": 29,
+      "current_seats": 40,
       "max_seats": 40,
-      "occupancy_percent": 72.5,
-      "capacity_message": "\u00d6ppe haub vou. | About half full."
+      "occupancy_percent": 100.0,
+      "capacity_message": "Im Mom\u00e4nt isch vou. Churzi Wartezyt. | At the moment we are full. Short waiting time."
     }
   ],
   "weather": {
-    "temperature": 5.8,
-    "apparent_temperature": 4.1,
-    "humidity": 89,
-    "precipitation": 0.3,
-    "weather_code": 61,
-    "weather_description": "Leichter Regen | Slight rain",
-    "cloud_cover": 100,
-    "is_rainy": true,
+    "temperature": 5.0,
+    "apparent_temperature": 3.3,
+    "humidity": 99,
+    "precipitation": 0.0,
+    "weather_code": 45,
+    "weather_description": "Nebel | Fog",
+    "cloud_cover": 87,
+    "is_rainy": false,
     "is_sunny": false
   }
 }
