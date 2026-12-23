@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T00:52:10.176089+01:00",
+  "timestamp": "2026-12-23T06:42:15.737015+01:00",
   "saunas": [
     {
       "name": "Sauna rechts",
@@ -10,13 +10,13 @@
     }
   ],
   "weather": {
-    "temperature": 3.7,
-    "apparent_temperature": 1.5,
-    "humidity": 92,
+    "temperature": 4.8,
+    "apparent_temperature": 2.7,
+    "humidity": 87,
     "precipitation": 0.0,
     "weather_code": 61,
     "weather_description": "Leichter Regen | Slight rain",
-    "cloud_cover": 99,
+    "cloud_cover": 100,
     "is_rainy": true,
     "is_sunny": false
   }
