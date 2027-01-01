@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:22:12.332103+01:00",
+  "timestamp": "2027-01-01T04:56:48.559065+01:00",
   "saunas": [
     {
       "name": "Sauna rechts",
@@ -10,14 +10,14 @@
     }
   ],
   "weather": {
-    "temperature": 2.7,
-    "apparent_temperature": -1.8,
+    "temperature": 2.3,
+    "apparent_temperature": -2.2,
     "humidity": 80,
     "precipitation": 0.0,
-    "weather_code": 80,
-    "weather_description": "Leichte Regenschauer | Slight rain showers",
-    "cloud_cover": 100,
-    "is_rainy": true,
+    "weather_code": 2,
+    "weather_description": "Teilweise bew\u00f6lkt | Partly cloudy",
+    "cloud_cover": 72,
+    "is_rainy": false,
     "is_sunny": false
   }
 }
